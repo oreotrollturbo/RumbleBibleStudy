@@ -1,11 +1,11 @@
 ﻿using Il2CppRUMBLE.Interactions.InteractionBase;
+using Il2CppRUMBLE.Players;
+using Il2CppRUMBLE.Players.Subsystems;
 using Il2CppTMPro;
 using MelonLoader;
 using RumbleModdingAPI.RMAPI;
 using UnityEngine;
 using BuildInfo = RumbleBibletudy.BuildInfo;
-using Object = UnityEngine.Object;
-using System;
 
 [assembly: MelonInfo(typeof(RumbleBibletudy.Main), BuildInfo.ModName, BuildInfo.ModVersion, BuildInfo.Author)]
 [assembly: MelonGame("Buckethead Entertainment", "RUMBLE")]
@@ -15,7 +15,7 @@ namespace RumbleBibletudy;
 public static class BuildInfo
 {
     public const string ModName = "RumbleBibletudy";
-    public const string ModVersion = "1.0.0";
+    public const string ModVersion = "1.0.1";
     public const string Description = "Shoutout my brother Jeus H Christ";
     public const string Author = "oreotrollturbo";
     public const string Company = "";
@@ -38,15 +38,23 @@ public class Main : MelonMod
         {
             SetupBibleStudy();
         }
-        
-        if (mapName == "Park")
+
+        bool isPark = mapName == "Park";
+
+        // Force the main toggle (and everything downstream of it) off whenever we're not on Park
+        if (!isPark && campfireSetup.toggleVisible.isOn)
         {
-            campfireSetup.Root.SetActive(campfireSetup.toggleVisible.isOn);
+            campfireSetup.toggleVisible.SetState(false);
         }
-        else
-        {
-            campfireSetup.Root.SetActive(false);
-        }
+
+        bool bibleStudyActive = isPark && campfireSetup.toggleVisible.isOn;
+        campfireSetup.Root.SetActive(bibleStudyActive);
+
+        // Sub-buttons stay hidden until the main campfire setup is actually turned on
+        campfireSetup.toggleSize.SetActive(bibleStudyActive);
+        campfireSetup.toggleFire.SetActive(bibleStudyActive);
+        campfireSetup.toggleCollision.SetActive(bibleStudyActive);
+        campfireSetup.toggleMuteEveryone.SetActive(bibleStudyActive);
     }
 
     public void SetupBibleStudy()
@@ -82,6 +90,8 @@ public class Main : MelonMod
             campfireSetup.Root.SetActive(state);
             campfireSetup.toggleSize.SetActive(state);
             campfireSetup.toggleFire.SetActive(state);
+            campfireSetup.toggleCollision.SetActive(state);
+            campfireSetup.toggleMuteEveryone.SetActive(state);
         };   //8.0693 -4.7024 -1.7616
         ToggleButton toggleToggleButton = new ToggleButton(new Vector3(8.0693f, -4.4024f, -1.7616f),"Toggle Bible study mode","BibleStudyToggle",(Transform)null,toggleButtonAction,false,true);
         toggleToggleButton.Rotate(Quaternion.Euler(90f, 292.3613f, 0));
@@ -148,7 +158,7 @@ public class Main : MelonMod
         // Initialize the default 1x1 bench configuration
         toggleSizeButtonAction(false);
         
-        ToggleButton toggleSizeButton = new ToggleButton(new Vector3(-0.2f, 0f, 0.3f),"Toggle last supper","BibleStudyMoreSeats",toggleToggleButton.button.transform,toggleSizeButtonAction,false,true);
+        ToggleButton toggleSizeButton = new ToggleButton(new Vector3(-0.4f, 0f, 0.3f),"Toggle last supper","BibleStudyMoreSeats",toggleToggleButton.button.transform,toggleSizeButtonAction,false,true);
         toggleToggleButton.Rotate(Quaternion.Euler(90f, 292.3613f, 0));
         campfireSetup.toggleSize = toggleSizeButton;
         
@@ -160,9 +170,25 @@ public class Main : MelonMod
            campfire.transform.GetChild(0).gameObject.SetActive(state);
            campfire.transform.GetChild(1).gameObject.SetActive(state);
         };
-        ToggleButton toggleFireButton = new ToggleButton(new Vector3(0.2f, 0f, 0.3f),"Toggle god's presence","BibleStudyToggleFire",toggleToggleButton.button.transform,toggleFireAction,true,true);
+        ToggleButton toggleFireButton = new ToggleButton(new Vector3(0.4f, 0f, 0.3f),"Toggle god's presence","BibleStudyToggleFire",toggleToggleButton.button.transform,toggleFireAction,true,true);
         toggleToggleButton.Rotate(Quaternion.Euler(90f, 292.3613f, 0));
         campfireSetup.toggleFire = toggleFireButton;
+        
+        Action<bool> muteEveryoneAction = (state) =>
+        { 
+            ToggleMuteEveryone(state);
+        };
+        ToggleButton toggleMuteEveryone = new ToggleButton(new Vector3(0.0f, 0.04f, 0.65f),"Toggle mute everyone","BibleStudyToggleMuteAll",toggleToggleButton.button.transform,muteEveryoneAction,false,true);
+        toggleMuteEveryone.Rotate(Quaternion.Euler(90f, 292.3613f, 0));
+        campfireSetup.toggleMuteEveryone = toggleMuteEveryone;
+        
+        Action<bool> toggleCollisionAction = (state) =>
+        {
+            ToggleAllCollision(state);
+        };
+        ToggleButton toggleCollisionButton = new ToggleButton(new Vector3(0f, 0.05f, 0.3f),"Toggle collision","BibleStudyToggleCollision",toggleToggleButton.button.transform,toggleCollisionAction,true,true);
+        toggleCollisionButton.Rotate(Quaternion.Euler(90f, 292.3613f, 0));
+        campfireSetup.toggleCollision = toggleCollisionButton;
     }
 
     public void LoadAssets()
@@ -198,6 +224,7 @@ public class Main : MelonMod
             instance.transform.SetParent(campfireSetup.Root.transform);
             instance.transform.localPosition = Vector3.zero;
             FixShaders(instance);
+            instance.gameObject.layer = 9;
             return instance;
         }
         else
@@ -236,6 +263,36 @@ public class Main : MelonMod
         MelonLogger.Msg($"Successfully updated shaders on {spawnedObject.name} to {shaderName}!");
     }
 
+    public static void ToggleMuteEveryone(bool mute)
+    {
+        foreach (Player player in Calls.Players.GetAllPlayers())
+        {
+            player.Controller.gameObject.
+                GetComponentInChildren<PlayerVoiceSystem>().SetRemoteMuteStatus(mute);
+        }
+    }
+    
+    public void ToggleAllCollision(bool state)
+    {
+        GameObject[] objects =
+        {
+            campfireSetup.campfire, campfireSetup.barrel, campfireSetup.lute, campfireSetup.tent,
+            campfireSetup.lantern, campfireSetup.crate,
+            campfireSetup.bench1, campfireSetup.bench2, campfireSetup.bench3, campfireSetup.bench4,
+            campfireSetup.bench5, campfireSetup.bench6, campfireSetup.bench7, campfireSetup.bench8
+        };
+
+        foreach (GameObject obj in objects)
+        {
+            if (obj == null) continue;
+
+            foreach (MeshCollider col in obj.GetComponentsInChildren<MeshCollider>(true))
+            {
+                col.enabled = state;
+            }
+        }
+    }
+    
     public struct CampfireSetupSmall
     {
         public GameObject Root;
@@ -259,13 +316,18 @@ public class Main : MelonMod
         public ToggleButton toggleVisible;
         public ToggleButton toggleSize;
         public ToggleButton toggleFire;
+        public ToggleButton toggleMuteEveryone;
+        public ToggleButton toggleCollision;
     }
+    
+    
     
     public class ToggleButton
     {
         public GameObject button;
         private GameObject label;
         private GameObject OnOffText;
+        private TextMeshPro toggleTextComponent;
         
         public bool isOn;
 
@@ -289,7 +351,7 @@ public class Main : MelonMod
             }
 
             button.transform.localPosition = localPosition;
-            button.transform.localRotation = Quaternion.Euler(90, 180, 0);
+            button.transform.localRotation = Quaternion.Euler(0, 0, 0);
 
             Color color = isOn ? Color.green : Color.red;
             string toggleText = isOn ? "On" : "Off";
@@ -298,12 +360,13 @@ public class Main : MelonMod
             OnOffText.name = objectName + " ToggleText";
             OnOffText.transform.SetParent(button.transform, false);
             OnOffText.transform.localPosition = new Vector3(0f, 0.12f, 0f); 
-            OnOffText.transform.localRotation = Quaternion.Euler(90, 180, 0);
+            OnOffText.transform.localRotation = Quaternion.Euler(90f, 180f, 0);
 
             TextMeshPro tmp = OnOffText.GetComponent<TextMeshPro>();
             tmp.text = toggleText;
             tmp.enableWordWrapping = false; 
             tmp.overflowMode = TextOverflowModes.Overflow; 
+            toggleTextComponent = tmp;
             
             OnOffText = Create.NewText(labelText, 0.5f, Color.white, Vector3.zero, Quaternion.identity);
             OnOffText.name = objectName + " label";
@@ -343,6 +406,20 @@ public class Main : MelonMod
             if (color != null)
             {
                 tmp.color = color;
+            }
+        }
+
+        /// <summary>
+        /// Updates isOn and the button's visual state directly, without invoking the bound action.
+        /// Used to silently reset a toggle (e.g. when leaving the Park map) without triggering side effects.
+        /// </summary>
+        public void SetState(bool state)
+        {
+            isOn = state;
+            if (toggleTextComponent != null)
+            {
+                toggleTextComponent.text = isOn ? "On" : "Off";
+                toggleTextComponent.color = isOn ? Color.green : Color.red;
             }
         }
 

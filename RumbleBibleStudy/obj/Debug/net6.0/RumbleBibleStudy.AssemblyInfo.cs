@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("RumbleBibleStudy")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e200b06c6584a07bf66d4d52707dafc192f216e3")]
 [assembly: System.Reflection.AssemblyProductAttribute("RumbleBibleStudy")]
 [assembly: System.Reflection.AssemblyTitleAttribute("RumbleBibleStudy")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
