@@ -11,15 +11,20 @@
           "0Harmony": "2.10.2.0",
           "AssetsTools.NET": "3.0.0.0",
           "Il2CppBucketheadEntertainment.Plugins": "0.0.0.0",
-          "Il2CppInterop.Runtime": "1.5.1.0",
+          "Il2CppInterop.Runtime": "1.5.3.0",
           "Il2Cppmscorlib": "4.0.0.0",
+          "Il2CppPhoton3Unity3D": "4.1.8.23",
+          "Il2CppPhotonRealtime": "0.0.0.0",
+          "Il2CppPhotonUnityNetworking": "0.0.0.0",
+          "Il2CppPhotonUnityNetworking.Utilities": "0.0.0.0",
+          "Il2CppPhotonVoice.PUN": "0.0.0.0",
           "Il2CppRUMBLE.AssetStore.ModernUIPack": "0.0.0.0",
           "Il2CppRUMBLE.Plugins": "0.0.0.0",
           "Il2CppRUMBLE.Runtime": "0.0.0.0",
-          "MelonLoader": "0.7.2.0",
-          "ModUI": "2.1.2.0",
+          "MelonLoader": "0.7.3.0",
           "Newtonsoft.Json": "13.0.0.0",
           "RumbleModdingAPI": "1.0.0.0",
+          "UIFramework": "1.0.0.0",
           "Unity.RenderPipelines.Core.Runtime": "0.0.0.0",
           "Unity.RenderPipelines.Universal.Runtime": "0.0.0.0",
           "Unity.TextMeshPro": "0.0.0.0",
@@ -27,8 +32,10 @@
           "UnityEngine.AssetBundleModule": "0.0.0.0",
           "UnityEngine.CoreModule": "0.0.0.0",
           "UnityEngine": "0.0.0.0",
-          "UnityEngine.Il2CppAssetBundleManager": "0.7.2.0",
+          "UnityEngine.Il2CppAssetBundleManager": "0.7.3.0",
           "UnityEngine.ImageConversionModule": "0.0.0.0",
+          "UnityEngine.MultiplayerModule": "0.0.0.0",
+          "UnityEngine.ParticleSystemModule": "0.0.0.0",
           "UnityEngine.PhysicsModule": "0.0.0.0",
           "UnityEngine.RenderAs2DModule": "0.0.0.0",
           "UnityEngine.UI": "1.0.0.0"
@@ -61,11 +68,11 @@
           }
         }
       },
-      "Il2CppInterop.Runtime/1.5.1.0": {
+      "Il2CppInterop.Runtime/1.5.3.0": {
         "runtime": {
           "Il2CppInterop.Runtime.dll": {
-            "assemblyVersion": "1.5.1.0",
-            "fileVersion": "1.5.1.0"
+            "assemblyVersion": "1.5.3.0",
+            "fileVersion": "1.5.3.0"
           }
         }
       },
@@ -73,6 +80,46 @@
         "runtime": {
           "Il2Cppmscorlib.dll": {
             "assemblyVersion": "4.0.0.0",
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "Il2CppPhoton3Unity3D/4.1.8.23": {
+        "runtime": {
+          "Il2CppPhoton3Unity3D.dll": {
+            "assemblyVersion": "4.1.8.23",
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "Il2CppPhotonRealtime/0.0.0.0": {
+        "runtime": {
+          "Il2CppPhotonRealtime.dll": {
+            "assemblyVersion": "0.0.0.0",
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "Il2CppPhotonUnityNetworking/0.0.0.0": {
+        "runtime": {
+          "Il2CppPhotonUnityNetworking.dll": {
+            "assemblyVersion": "0.0.0.0",
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "Il2CppPhotonUnityNetworking.Utilities/0.0.0.0": {
+        "runtime": {
+          "Il2CppPhotonUnityNetworking.Utilities.dll": {
+            "assemblyVersion": "0.0.0.0",
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "Il2CppPhotonVoice.PUN/0.0.0.0": {
+        "runtime": {
+          "Il2CppPhotonVoice.PUN.dll": {
+            "assemblyVersion": "0.0.0.0",
             "fileVersion": "0.0.0.0"
           }
         }
@@ -101,19 +148,11 @@
           }
         }
       },
-      "MelonLoader/0.7.2.0": {
+      "MelonLoader/0.7.3.0": {
         "runtime": {
           "MelonLoader.dll": {
-            "assemblyVersion": "0.7.2.0",
-            "fileVersion": "0.7.2.0"
-          }
-        }
-      },
-      "ModUI/2.1.2.0": {
-        "runtime": {
-          "ModUI.dll": {
-            "assemblyVersion": "2.1.2.0",
-            "fileVersion": "2.1.2.0"
+            "assemblyVersion": "0.7.3.0",
+            "fileVersion": "0.7.3.0"
           }
         }
       },
@@ -128,6 +167,14 @@
       "RumbleModdingAPI/1.0.0.0": {
         "runtime": {
           "RumbleModdingAPI.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "UIFramework/1.0.0.0": {
+        "runtime": {
+          "UIFramework.dll": {
             "assemblyVersion": "1.0.0.0",
             "fileVersion": "1.0.0.0"
           }
@@ -189,17 +236,33 @@
           }
         }
       },
-      "UnityEngine.Il2CppAssetBundleManager/0.7.2.0": {
+      "UnityEngine.Il2CppAssetBundleManager/0.7.3.0": {
         "runtime": {
           "UnityEngine.Il2CppAssetBundleManager.dll": {
-            "assemblyVersion": "0.7.2.0",
-            "fileVersion": "0.7.2.0"
+            "assemblyVersion": "0.7.3.0",
+            "fileVersion": "0.7.3.0"
           }
         }
       },
       "UnityEngine.ImageConversionModule/0.0.0.0": {
         "runtime": {
           "UnityEngine.ImageConversionModule.dll": {
+            "assemblyVersion": "0.0.0.0",
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "UnityEngine.MultiplayerModule/0.0.0.0": {
+        "runtime": {
+          "UnityEngine.MultiplayerModule.dll": {
+            "assemblyVersion": "0.0.0.0",
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "UnityEngine.ParticleSystemModule/0.0.0.0": {
+        "runtime": {
+          "UnityEngine.ParticleSystemModule.dll": {
             "assemblyVersion": "0.0.0.0",
             "fileVersion": "0.0.0.0"
           }
@@ -237,11 +300,51 @@
           }
         }
       },
-      "Il2CppInterop.Common/1.5.1.0": {
+      "Il2CppInterop.Common/1.5.3.0": {
         "runtime": {
           "Il2CppInterop.Common.dll": {
-            "assemblyVersion": "1.5.1.0",
-            "fileVersion": "1.5.1.0"
+            "assemblyVersion": "1.5.3.0",
+            "fileVersion": "1.5.3.0"
+          }
+        }
+      },
+      "Il2CppSystem.Core/4.0.0.0": {
+        "runtime": {
+          "Il2CppSystem.Core.dll": {
+            "assemblyVersion": "4.0.0.0",
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "Il2CppSystem/4.0.0.0": {
+        "runtime": {
+          "Il2CppSystem.dll": {
+            "assemblyVersion": "4.0.0.0",
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "Il2CppSystem.Numerics/4.0.0.0": {
+        "runtime": {
+          "Il2CppSystem.Numerics.dll": {
+            "assemblyVersion": "4.0.0.0",
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "UnityEngine.Physics2DModule/0.0.0.0": {
+        "runtime": {
+          "UnityEngine.Physics2DModule.dll": {
+            "assemblyVersion": "0.0.0.0",
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "Il2CppPhotonVoice/0.0.0.0": {
+        "runtime": {
+          "Il2CppPhotonVoice.dll": {
+            "assemblyVersion": "0.0.0.0",
+            "fileVersion": "0.0.0.0"
           }
         }
       },
@@ -285,30 +388,6 @@
           }
         }
       },
-      "Il2CppSystem/4.0.0.0": {
-        "runtime": {
-          "Il2CppSystem.dll": {
-            "assemblyVersion": "4.0.0.0",
-            "fileVersion": "0.0.0.0"
-          }
-        }
-      },
-      "UnityEngine.UnityWebRequestModule/0.0.0.0": {
-        "runtime": {
-          "UnityEngine.UnityWebRequestModule.dll": {
-            "assemblyVersion": "0.0.0.0",
-            "fileVersion": "0.0.0.0"
-          }
-        }
-      },
-      "UnityEngine.IMGUIModule/0.0.0.0": {
-        "runtime": {
-          "UnityEngine.IMGUIModule.dll": {
-            "assemblyVersion": "0.0.0.0",
-            "fileVersion": "0.0.0.0"
-          }
-        }
-      },
       "UnityEngine.AndroidJNIModule/0.0.0.0": {
         "runtime": {
           "UnityEngine.AndroidJNIModule.dll": {
@@ -325,22 +404,6 @@
           }
         }
       },
-      "Il2CppPhotonUnityNetworking/0.0.0.0": {
-        "runtime": {
-          "Il2CppPhotonUnityNetworking.dll": {
-            "assemblyVersion": "0.0.0.0",
-            "fileVersion": "0.0.0.0"
-          }
-        }
-      },
-      "Il2CppPhoton3Unity3D/4.1.8.17": {
-        "runtime": {
-          "Il2CppPhoton3Unity3D.dll": {
-            "assemblyVersion": "4.1.8.17",
-            "fileVersion": "0.0.0.0"
-          }
-        }
-      },
       "Unity.Profiling.Core/0.0.0.0": {
         "runtime": {
           "Unity.Profiling.Core.dll": {
@@ -349,17 +412,17 @@
           }
         }
       },
-      "Il2CppSystem.Core/4.0.0.0": {
+      "Il2CppPlayFab/0.0.0.0": {
         "runtime": {
-          "Il2CppSystem.Core.dll": {
-            "assemblyVersion": "4.0.0.0",
+          "Il2CppPlayFab.dll": {
+            "assemblyVersion": "0.0.0.0",
             "fileVersion": "0.0.0.0"
           }
         }
       },
-      "Il2CppPlayFab/0.0.0.0": {
+      "Il2CppSmartLocalization/0.0.0.0": {
         "runtime": {
-          "Il2CppPlayFab.dll": {
+          "Il2CppSmartLocalization.dll": {
             "assemblyVersion": "0.0.0.0",
             "fileVersion": "0.0.0.0"
           }
@@ -373,9 +436,17 @@
           }
         }
       },
-      "Il2CppPhotonRealtime/0.0.0.0": {
+      "Il2CppDiscord.Sdk/0.0.0.0": {
         "runtime": {
-          "Il2CppPhotonRealtime.dll": {
+          "Il2CppDiscord.Sdk.dll": {
+            "assemblyVersion": "0.0.0.0",
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "Il2CppPhotonChat/0.0.0.0": {
+        "runtime": {
+          "Il2CppPhotonChat.dll": {
             "assemblyVersion": "0.0.0.0",
             "fileVersion": "0.0.0.0"
           }
@@ -385,14 +456,6 @@
         "runtime": {
           "Unity.Timeline.dll": {
             "assemblyVersion": "1.0.0.0",
-            "fileVersion": "0.0.0.0"
-          }
-        }
-      },
-      "Il2CppSmartLocalization/0.0.0.0": {
-        "runtime": {
-          "Il2CppSmartLocalization.dll": {
-            "assemblyVersion": "0.0.0.0",
             "fileVersion": "0.0.0.0"
           }
         }
@@ -413,14 +476,6 @@
           }
         }
       },
-      "UnityEngine.ParticleSystemModule/0.0.0.0": {
-        "runtime": {
-          "UnityEngine.ParticleSystemModule.dll": {
-            "assemblyVersion": "0.0.0.0",
-            "fileVersion": "0.0.0.0"
-          }
-        }
-      },
       "Il2CppPhotonVoice.API/0.0.0.0": {
         "runtime": {
           "Il2CppPhotonVoice.API.dll": {
@@ -429,33 +484,25 @@
           }
         }
       },
-      "Il2CppPhotonVoice/0.0.0.0": {
-        "runtime": {
-          "Il2CppPhotonVoice.dll": {
-            "assemblyVersion": "0.0.0.0",
-            "fileVersion": "0.0.0.0"
-          }
-        }
-      },
-      "Unity.InputSystem/1.16.0.0": {
+      "Unity.InputSystem/1.20.1.0": {
         "runtime": {
           "Unity.InputSystem.dll": {
-            "assemblyVersion": "1.16.0.0",
+            "assemblyVersion": "1.20.1.0",
             "fileVersion": "0.0.0.0"
           }
         }
       },
-      "Il2CppPhotonChat/0.0.0.0": {
+      "UnityEngine.MathematicsModule/0.0.0.0": {
         "runtime": {
-          "Il2CppPhotonChat.dll": {
+          "UnityEngine.MathematicsModule.dll": {
             "assemblyVersion": "0.0.0.0",
             "fileVersion": "0.0.0.0"
           }
         }
       },
-      "Unity.Mathematics/0.0.0.0": {
+      "UnityEngine.UnityWebRequestModule/0.0.0.0": {
         "runtime": {
-          "Unity.Mathematics.dll": {
+          "UnityEngine.UnityWebRequestModule.dll": {
             "assemblyVersion": "0.0.0.0",
             "fileVersion": "0.0.0.0"
           }
@@ -472,6 +519,46 @@
       "Il2CppRUMBLE.Platform.Info.Steam/0.0.0.0": {
         "runtime": {
           "Il2CppRUMBLE.Platform.Info.Steam.dll": {
+            "assemblyVersion": "0.0.0.0",
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "TerraFX.Interop.Windows/10.0.22621.2": {
+        "runtime": {
+          "TerraFX.Interop.Windows.dll": {
+            "assemblyVersion": "10.0.22621.2",
+            "fileVersion": "10.0.22621.2"
+          }
+        }
+      },
+      "Iced/1.21.0.0": {
+        "runtime": {
+          "Iced.dll": {
+            "assemblyVersion": "1.21.0.0",
+            "fileVersion": "1.21.0.0"
+          }
+        }
+      },
+      "UnityEngine.InputLegacyModule/0.0.0.0": {
+        "runtime": {
+          "UnityEngine.InputLegacyModule.dll": {
+            "assemblyVersion": "0.0.0.0",
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "Tomlet/6.2.0.0": {
+        "runtime": {
+          "Tomlet.dll": {
+            "assemblyVersion": "6.2.0.0",
+            "fileVersion": "6.2.0.0"
+          }
+        }
+      },
+      "UnityEngine.IMGUIModule/0.0.0.0": {
+        "runtime": {
+          "UnityEngine.IMGUIModule.dll": {
             "assemblyVersion": "0.0.0.0",
             "fileVersion": "0.0.0.0"
           }
@@ -509,6 +596,38 @@
           }
         }
       },
+      "Unity.RenderPipelines.Core.Runtime.Shared/0.0.0.0": {
+        "runtime": {
+          "Unity.RenderPipelines.Core.Runtime.Shared.dll": {
+            "assemblyVersion": "0.0.0.0",
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "UnityEngine.ScriptingModule/0.0.0.0": {
+        "runtime": {
+          "UnityEngine.ScriptingModule.dll": {
+            "assemblyVersion": "0.0.0.0",
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "Unity.Scripting/0.0.0.0": {
+        "runtime": {
+          "Unity.Scripting.dll": {
+            "assemblyVersion": "0.0.0.0",
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "AssetRipper.Primitives/3.2.0.0": {
+        "runtime": {
+          "AssetRipper.Primitives.dll": {
+            "assemblyVersion": "3.2.0.0",
+            "fileVersion": "3.2.0.0"
+          }
+        }
+      },
       "MonoMod.Utils/22.7.31.1": {
         "runtime": {
           "MonoMod.Utils.dll": {
@@ -533,22 +652,6 @@
           }
         }
       },
-      "AssetRipper.Primitives/3.2.0.0": {
-        "runtime": {
-          "AssetRipper.Primitives.dll": {
-            "assemblyVersion": "3.2.0.0",
-            "fileVersion": "3.2.0.0"
-          }
-        }
-      },
-      "Tomlet/6.2.0.0": {
-        "runtime": {
-          "Tomlet.dll": {
-            "assemblyVersion": "6.2.0.0",
-            "fileVersion": "6.2.0.0"
-          }
-        }
-      },
       "AsmResolver.DotNet/6.0.0.0": {
         "runtime": {
           "AsmResolver.DotNet.dll": {
@@ -570,22 +673,6 @@
           "AsmResolver.dll": {
             "assemblyVersion": "6.0.0.0",
             "fileVersion": "6.0.0.0"
-          }
-        }
-      },
-      "Il2CppInterop.Generator/1.5.1.0": {
-        "runtime": {
-          "Il2CppInterop.Generator.dll": {
-            "assemblyVersion": "1.5.1.0",
-            "fileVersion": "1.5.1.0"
-          }
-        }
-      },
-      "Iced/1.21.0.0": {
-        "runtime": {
-          "Iced.dll": {
-            "assemblyVersion": "1.21.0.0",
-            "fileVersion": "1.21.0.0"
           }
         }
       },
@@ -629,22 +716,6 @@
           }
         }
       },
-      "Il2CppInterop.HarmonySupport/1.5.1.0": {
-        "runtime": {
-          "Il2CppInterop.HarmonySupport.dll": {
-            "assemblyVersion": "1.5.1.0",
-            "fileVersion": "1.5.1.0"
-          }
-        }
-      },
-      "UnityEngine.InputLegacyModule/0.0.0.0": {
-        "runtime": {
-          "UnityEngine.InputLegacyModule.dll": {
-            "assemblyVersion": "0.0.0.0",
-            "fileVersion": "0.0.0.0"
-          }
-        }
-      },
       "UnityEngine.TextCoreFontEngineModule/0.0.0.0": {
         "runtime": {
           "UnityEngine.TextCoreFontEngineModule.dll": {
@@ -653,25 +724,9 @@
           }
         }
       },
-      "UnityEngine.SharedInternalsModule/0.0.0.0": {
-        "runtime": {
-          "UnityEngine.SharedInternalsModule.dll": {
-            "assemblyVersion": "0.0.0.0",
-            "fileVersion": "0.0.0.0"
-          }
-        }
-      },
       "UnityEngine.UIElementsModule/0.0.0.0": {
         "runtime": {
           "UnityEngine.UIElementsModule.dll": {
-            "assemblyVersion": "0.0.0.0",
-            "fileVersion": "0.0.0.0"
-          }
-        }
-      },
-      "UnityEngine.Physics2DModule/0.0.0.0": {
-        "runtime": {
-          "UnityEngine.Physics2DModule.dll": {
             "assemblyVersion": "0.0.0.0",
             "fileVersion": "0.0.0.0"
           }
@@ -701,18 +756,18 @@
           }
         }
       },
-      "UnityEngine.TextCoreTextEngineModule/0.0.0.0": {
+      "UnityEngine.PhysicsCore2DModule/0.0.0.0": {
         "runtime": {
-          "UnityEngine.TextCoreTextEngineModule.dll": {
+          "UnityEngine.PhysicsCore2DModule.dll": {
             "assemblyVersion": "0.0.0.0",
             "fileVersion": "0.0.0.0"
           }
         }
       },
-      "Il2CppSystem.Numerics/4.0.0.0": {
+      "Unity.XR.CompositionLayers/0.0.0.0": {
         "runtime": {
-          "Il2CppSystem.Numerics.dll": {
-            "assemblyVersion": "4.0.0.0",
+          "Unity.XR.CompositionLayers.dll": {
+            "assemblyVersion": "0.0.0.0",
             "fileVersion": "0.0.0.0"
           }
         }
@@ -720,6 +775,14 @@
       "UnityEngine.UnityAnalyticsCommonModule/0.0.0.0": {
         "runtime": {
           "UnityEngine.UnityAnalyticsCommonModule.dll": {
+            "assemblyVersion": "0.0.0.0",
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "UnityEngine.VideoModule/0.0.0.0": {
+        "runtime": {
+          "UnityEngine.VideoModule.dll": {
             "assemblyVersion": "0.0.0.0",
             "fileVersion": "0.0.0.0"
           }
@@ -741,17 +804,17 @@
           }
         }
       },
-      "Il2CppLIV.NativeAudioBridge/0.0.0.0": {
+      "Il2CppLIV.LCKCore/0.0.0.0": {
         "runtime": {
-          "Il2CppLIV.NativeAudioBridge.dll": {
+          "Il2CppLIV.LCKCore.dll": {
             "assemblyVersion": "0.0.0.0",
             "fileVersion": "0.0.0.0"
           }
         }
       },
-      "Il2CppLIV.LCKCore/0.0.0.0": {
+      "Il2CppLIV.NativeAudioBridge/0.0.0.0": {
         "runtime": {
-          "Il2CppLIV.LCKCore.dll": {
+          "Il2CppLIV.NativeAudioBridge.dll": {
             "assemblyVersion": "0.0.0.0",
             "fileVersion": "0.0.0.0"
           }
@@ -789,9 +852,17 @@
           }
         }
       },
-      "Unity.Burst/0.0.0.0": {
+      "UnityEngine.TextCoreTextEngineModule/0.0.0.0": {
         "runtime": {
-          "Unity.Burst.dll": {
+          "UnityEngine.TextCoreTextEngineModule.dll": {
+            "assemblyVersion": "0.0.0.0",
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "UnityEngine.BurstModule/0.0.0.0": {
+        "runtime": {
+          "UnityEngine.BurstModule.dll": {
             "assemblyVersion": "0.0.0.0",
             "fileVersion": "0.0.0.0"
           }
@@ -805,6 +876,14 @@
           }
         }
       },
+      "Il2CppSystem.Runtime.CompilerServices.Unsafe/6.0.0.0": {
+        "runtime": {
+          "Il2CppSystem.Runtime.CompilerServices.Unsafe.dll": {
+            "assemblyVersion": "6.0.0.0",
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
       "WebSocketDotNet/1.0.0.0": {
         "runtime": {
           "WebSocketDotNet.dll": {
@@ -813,25 +892,9 @@
           }
         }
       },
-      "MonoMod.Backports/1.1.2.0": {
-        "runtime": {
-          "MonoMod.Backports.dll": {
-            "assemblyVersion": "1.1.2.0",
-            "fileVersion": "1.1.2.0"
-          }
-        }
-      },
       "UnityEngine.PropertiesModule/0.0.0.0": {
         "runtime": {
           "UnityEngine.PropertiesModule.dll": {
-            "assemblyVersion": "0.0.0.0",
-            "fileVersion": "0.0.0.0"
-          }
-        }
-      },
-      "UnityEngine.HierarchyCoreModule/0.0.0.0": {
-        "runtime": {
-          "UnityEngine.HierarchyCoreModule.dll": {
             "assemblyVersion": "0.0.0.0",
             "fileVersion": "0.0.0.0"
           }
@@ -845,9 +908,25 @@
           }
         }
       },
+      "UnityEngine.HierarchyCoreModule/0.0.0.0": {
+        "runtime": {
+          "UnityEngine.HierarchyCoreModule.dll": {
+            "assemblyVersion": "0.0.0.0",
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
       "UnityEngine.JSONSerializeModule/0.0.0.0": {
         "runtime": {
           "UnityEngine.JSONSerializeModule.dll": {
+            "assemblyVersion": "0.0.0.0",
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "Unity.XR.CoreUtils/0.0.0.0": {
+        "runtime": {
+          "Unity.XR.CoreUtils.dll": {
             "assemblyVersion": "0.0.0.0",
             "fileVersion": "0.0.0.0"
           }
@@ -857,14 +936,6 @@
         "runtime": {
           "Il2CppLIV.LCKCore.ThirdParty.MessagePack.dll": {
             "assemblyVersion": "0.0.0.0",
-            "fileVersion": "0.0.0.0"
-          }
-        }
-      },
-      "MonoMod.ILHelpers/1.1.0.0": {
-        "runtime": {
-          "MonoMod.ILHelpers.dll": {
-            "assemblyVersion": "1.1.0.0",
             "fileVersion": "0.0.0.0"
           }
         }
@@ -892,12 +963,37 @@
       "serviceable": false,
       "sha512": ""
     },
-    "Il2CppInterop.Runtime/1.5.1.0": {
+    "Il2CppInterop.Runtime/1.5.3.0": {
       "type": "reference",
       "serviceable": false,
       "sha512": ""
     },
     "Il2Cppmscorlib/4.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Il2CppPhoton3Unity3D/4.1.8.23": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Il2CppPhotonRealtime/0.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Il2CppPhotonUnityNetworking/0.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Il2CppPhotonUnityNetworking.Utilities/0.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Il2CppPhotonVoice.PUN/0.0.0.0": {
       "type": "reference",
       "serviceable": false,
       "sha512": ""
@@ -917,12 +1013,7 @@
       "serviceable": false,
       "sha512": ""
     },
-    "MelonLoader/0.7.2.0": {
-      "type": "reference",
-      "serviceable": false,
-      "sha512": ""
-    },
-    "ModUI/2.1.2.0": {
+    "MelonLoader/0.7.3.0": {
       "type": "reference",
       "serviceable": false,
       "sha512": ""
@@ -933,6 +1024,11 @@
       "sha512": ""
     },
     "RumbleModdingAPI/1.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "UIFramework/1.0.0.0": {
       "type": "reference",
       "serviceable": false,
       "sha512": ""
@@ -972,12 +1068,22 @@
       "serviceable": false,
       "sha512": ""
     },
-    "UnityEngine.Il2CppAssetBundleManager/0.7.2.0": {
+    "UnityEngine.Il2CppAssetBundleManager/0.7.3.0": {
       "type": "reference",
       "serviceable": false,
       "sha512": ""
     },
     "UnityEngine.ImageConversionModule/0.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "UnityEngine.MultiplayerModule/0.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "UnityEngine.ParticleSystemModule/0.0.0.0": {
       "type": "reference",
       "serviceable": false,
       "sha512": ""
@@ -1002,7 +1108,32 @@
       "serviceable": false,
       "sha512": ""
     },
-    "Il2CppInterop.Common/1.5.1.0": {
+    "Il2CppInterop.Common/1.5.3.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Il2CppSystem.Core/4.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Il2CppSystem/4.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Il2CppSystem.Numerics/4.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "UnityEngine.Physics2DModule/0.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Il2CppPhotonVoice/0.0.0.0": {
       "type": "reference",
       "serviceable": false,
       "sha512": ""
@@ -1032,21 +1163,6 @@
       "serviceable": false,
       "sha512": ""
     },
-    "Il2CppSystem/4.0.0.0": {
-      "type": "reference",
-      "serviceable": false,
-      "sha512": ""
-    },
-    "UnityEngine.UnityWebRequestModule/0.0.0.0": {
-      "type": "reference",
-      "serviceable": false,
-      "sha512": ""
-    },
-    "UnityEngine.IMGUIModule/0.0.0.0": {
-      "type": "reference",
-      "serviceable": false,
-      "sha512": ""
-    },
     "UnityEngine.AndroidJNIModule/0.0.0.0": {
       "type": "reference",
       "serviceable": false,
@@ -1057,22 +1173,7 @@
       "serviceable": false,
       "sha512": ""
     },
-    "Il2CppPhotonUnityNetworking/0.0.0.0": {
-      "type": "reference",
-      "serviceable": false,
-      "sha512": ""
-    },
-    "Il2CppPhoton3Unity3D/4.1.8.17": {
-      "type": "reference",
-      "serviceable": false,
-      "sha512": ""
-    },
     "Unity.Profiling.Core/0.0.0.0": {
-      "type": "reference",
-      "serviceable": false,
-      "sha512": ""
-    },
-    "Il2CppSystem.Core/4.0.0.0": {
       "type": "reference",
       "serviceable": false,
       "sha512": ""
@@ -1082,22 +1183,27 @@
       "serviceable": false,
       "sha512": ""
     },
+    "Il2CppSmartLocalization/0.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
     "Unity.XR.OpenXR/0.0.0.0": {
       "type": "reference",
       "serviceable": false,
       "sha512": ""
     },
-    "Il2CppPhotonRealtime/0.0.0.0": {
+    "Il2CppDiscord.Sdk/0.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Il2CppPhotonChat/0.0.0.0": {
       "type": "reference",
       "serviceable": false,
       "sha512": ""
     },
     "Unity.Timeline/1.0.0.0": {
-      "type": "reference",
-      "serviceable": false,
-      "sha512": ""
-    },
-    "Il2CppSmartLocalization/0.0.0.0": {
       "type": "reference",
       "serviceable": false,
       "sha512": ""
@@ -1112,32 +1218,22 @@
       "serviceable": false,
       "sha512": ""
     },
-    "UnityEngine.ParticleSystemModule/0.0.0.0": {
-      "type": "reference",
-      "serviceable": false,
-      "sha512": ""
-    },
     "Il2CppPhotonVoice.API/0.0.0.0": {
       "type": "reference",
       "serviceable": false,
       "sha512": ""
     },
-    "Il2CppPhotonVoice/0.0.0.0": {
+    "Unity.InputSystem/1.20.1.0": {
       "type": "reference",
       "serviceable": false,
       "sha512": ""
     },
-    "Unity.InputSystem/1.16.0.0": {
+    "UnityEngine.MathematicsModule/0.0.0.0": {
       "type": "reference",
       "serviceable": false,
       "sha512": ""
     },
-    "Il2CppPhotonChat/0.0.0.0": {
-      "type": "reference",
-      "serviceable": false,
-      "sha512": ""
-    },
-    "Unity.Mathematics/0.0.0.0": {
+    "UnityEngine.UnityWebRequestModule/0.0.0.0": {
       "type": "reference",
       "serviceable": false,
       "sha512": ""
@@ -1148,6 +1244,31 @@
       "sha512": ""
     },
     "Il2CppRUMBLE.Platform.Info.Steam/0.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "TerraFX.Interop.Windows/10.0.22621.2": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Iced/1.21.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "UnityEngine.InputLegacyModule/0.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Tomlet/6.2.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "UnityEngine.IMGUIModule/0.0.0.0": {
       "type": "reference",
       "serviceable": false,
       "sha512": ""
@@ -1172,6 +1293,26 @@
       "serviceable": false,
       "sha512": ""
     },
+    "Unity.RenderPipelines.Core.Runtime.Shared/0.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "UnityEngine.ScriptingModule/0.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Unity.Scripting/0.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "AssetRipper.Primitives/3.2.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
     "MonoMod.Utils/22.7.31.1": {
       "type": "reference",
       "serviceable": false,
@@ -1187,16 +1328,6 @@
       "serviceable": false,
       "sha512": ""
     },
-    "AssetRipper.Primitives/3.2.0.0": {
-      "type": "reference",
-      "serviceable": false,
-      "sha512": ""
-    },
-    "Tomlet/6.2.0.0": {
-      "type": "reference",
-      "serviceable": false,
-      "sha512": ""
-    },
     "AsmResolver.DotNet/6.0.0.0": {
       "type": "reference",
       "serviceable": false,
@@ -1208,16 +1339,6 @@
       "sha512": ""
     },
     "AsmResolver/6.0.0.0": {
-      "type": "reference",
-      "serviceable": false,
-      "sha512": ""
-    },
-    "Il2CppInterop.Generator/1.5.1.0": {
-      "type": "reference",
-      "serviceable": false,
-      "sha512": ""
-    },
-    "Iced/1.21.0.0": {
       "type": "reference",
       "serviceable": false,
       "sha512": ""
@@ -1247,32 +1368,12 @@
       "serviceable": false,
       "sha512": ""
     },
-    "Il2CppInterop.HarmonySupport/1.5.1.0": {
-      "type": "reference",
-      "serviceable": false,
-      "sha512": ""
-    },
-    "UnityEngine.InputLegacyModule/0.0.0.0": {
-      "type": "reference",
-      "serviceable": false,
-      "sha512": ""
-    },
     "UnityEngine.TextCoreFontEngineModule/0.0.0.0": {
       "type": "reference",
       "serviceable": false,
       "sha512": ""
     },
-    "UnityEngine.SharedInternalsModule/0.0.0.0": {
-      "type": "reference",
-      "serviceable": false,
-      "sha512": ""
-    },
     "UnityEngine.UIElementsModule/0.0.0.0": {
-      "type": "reference",
-      "serviceable": false,
-      "sha512": ""
-    },
-    "UnityEngine.Physics2DModule/0.0.0.0": {
       "type": "reference",
       "serviceable": false,
       "sha512": ""
@@ -1292,17 +1393,22 @@
       "serviceable": false,
       "sha512": ""
     },
-    "UnityEngine.TextCoreTextEngineModule/0.0.0.0": {
+    "UnityEngine.PhysicsCore2DModule/0.0.0.0": {
       "type": "reference",
       "serviceable": false,
       "sha512": ""
     },
-    "Il2CppSystem.Numerics/4.0.0.0": {
+    "Unity.XR.CompositionLayers/0.0.0.0": {
       "type": "reference",
       "serviceable": false,
       "sha512": ""
     },
     "UnityEngine.UnityAnalyticsCommonModule/0.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "UnityEngine.VideoModule/0.0.0.0": {
       "type": "reference",
       "serviceable": false,
       "sha512": ""
@@ -1317,12 +1423,12 @@
       "serviceable": false,
       "sha512": ""
     },
-    "Il2CppLIV.NativeAudioBridge/0.0.0.0": {
+    "Il2CppLIV.LCKCore/0.0.0.0": {
       "type": "reference",
       "serviceable": false,
       "sha512": ""
     },
-    "Il2CppLIV.LCKCore/0.0.0.0": {
+    "Il2CppLIV.NativeAudioBridge/0.0.0.0": {
       "type": "reference",
       "serviceable": false,
       "sha512": ""
@@ -1347,7 +1453,12 @@
       "serviceable": false,
       "sha512": ""
     },
-    "Unity.Burst/0.0.0.0": {
+    "UnityEngine.TextCoreTextEngineModule/0.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "UnityEngine.BurstModule/0.0.0.0": {
       "type": "reference",
       "serviceable": false,
       "sha512": ""
@@ -1357,12 +1468,12 @@
       "serviceable": false,
       "sha512": ""
     },
-    "WebSocketDotNet/1.0.0.0": {
+    "Il2CppSystem.Runtime.CompilerServices.Unsafe/6.0.0.0": {
       "type": "reference",
       "serviceable": false,
       "sha512": ""
     },
-    "MonoMod.Backports/1.1.2.0": {
+    "WebSocketDotNet/1.0.0.0": {
       "type": "reference",
       "serviceable": false,
       "sha512": ""
@@ -1372,12 +1483,12 @@
       "serviceable": false,
       "sha512": ""
     },
-    "UnityEngine.HierarchyCoreModule/0.0.0.0": {
+    "UnityEngine.InputForUIModule/0.0.0.0": {
       "type": "reference",
       "serviceable": false,
       "sha512": ""
     },
-    "UnityEngine.InputForUIModule/0.0.0.0": {
+    "UnityEngine.HierarchyCoreModule/0.0.0.0": {
       "type": "reference",
       "serviceable": false,
       "sha512": ""
@@ -1387,12 +1498,12 @@
       "serviceable": false,
       "sha512": ""
     },
-    "Il2CppLIV.LCKCore.ThirdParty.MessagePack/0.0.0.0": {
+    "Unity.XR.CoreUtils/0.0.0.0": {
       "type": "reference",
       "serviceable": false,
       "sha512": ""
     },
-    "MonoMod.ILHelpers/1.1.0.0": {
+    "Il2CppLIV.LCKCore.ThirdParty.MessagePack/0.0.0.0": {
       "type": "reference",
       "serviceable": false,
       "sha512": ""

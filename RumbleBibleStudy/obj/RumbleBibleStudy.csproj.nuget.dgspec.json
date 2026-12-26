@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\oreot\\RiderProjects\\RumbleBibleStudy\\RumbleBibleStudy\\RumbleBibleStudy.csproj": {}
+    "/var/home/oreotrollturbo/Desktop/Mod code/Rumble/RumbleBibleStudy/RumbleBibleStudy/RumbleBibleStudy.csproj": {}
   },
   "projects": {
-    "C:\\Users\\oreot\\RiderProjects\\RumbleBibleStudy\\RumbleBibleStudy\\RumbleBibleStudy.csproj": {
+    "/var/home/oreotrollturbo/Desktop/Mod code/Rumble/RumbleBibleStudy/RumbleBibleStudy/RumbleBibleStudy.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\oreot\\RiderProjects\\RumbleBibleStudy\\RumbleBibleStudy\\RumbleBibleStudy.csproj",
+        "projectUniqueName": "/var/home/oreotrollturbo/Desktop/Mod code/Rumble/RumbleBibleStudy/RumbleBibleStudy/RumbleBibleStudy.csproj",
         "projectName": "RumbleBibleStudy",
-        "projectPath": "C:\\Users\\oreot\\RiderProjects\\RumbleBibleStudy\\RumbleBibleStudy\\RumbleBibleStudy.csproj",
-        "packagesPath": "C:\\Users\\oreot\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\oreot\\RiderProjects\\RumbleBibleStudy\\RumbleBibleStudy\\obj\\",
+        "projectPath": "/var/home/oreotrollturbo/Desktop/Mod code/Rumble/RumbleBibleStudy/RumbleBibleStudy/RumbleBibleStudy.csproj",
+        "packagesPath": "/var/home/oreotrollturbo/.nuget/packages/",
+        "outputPath": "/var/home/oreotrollturbo/Desktop/Mod code/Rumble/RumbleBibleStudy/RumbleBibleStudy/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\oreot\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "/var/home/oreotrollturbo/.nuget/NuGet/NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net6.0"
@@ -24,6 +24,7 @@
         },
         "frameworks": {
           "net6.0": {
+            "framework": "net6.0",
             "targetAlias": "net6.0",
             "projectReferences": {}
           }
@@ -36,6 +37,7 @@
       },
       "frameworks": {
         "net6.0": {
+          "framework": "net6.0",
           "targetAlias": "net6.0",
           "imports": [
             "net461",
@@ -53,7 +55,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Users\\oreot\\.dotnet\\sdk\\6.0.428\\RuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "/var/home/oreotrollturbo/.dotnet/sdk/6.0.428/RuntimeIdentifierGraph.json"
         }
       }
     }
